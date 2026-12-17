@@ -142,3 +142,10 @@ I manually tested the expense create, read, update, and delete operations. I als
 ![SpendSense list of expenses](docs/screenshots/list_of_expenses.png)
 
 ## Demo
+https://spendsense-psi-eight.vercel.app/
+
+### Deployment
+** Frontend : Vercel(client/)
+** Backend : Render (server/)
+** Database : MongoDB Atlas
+
