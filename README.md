@@ -145,7 +145,7 @@ I manually tested the expense create, read, update, and delete operations. I als
 https://spendsense-psi-eight.vercel.app/
 
 ### Deployment
-** Frontend : Vercel(client/)
-** Backend : Render (server/)
-** Database : MongoDB Atlas
+- Frontend : [Vercel](https://spendsense-psi-eight.vercel.app/)
+- Backend : Render (server/)
+- Database : MongoDB Atlas
 
